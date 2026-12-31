@@ -5,7 +5,7 @@
 - 🤔 &nbsp; Exploring new technologies and developing software solutions.
 - 🎓 &nbsp; Studied BSIT at STI College Balagtas.
 - 💼 &nbsp; Doing part time freelance work.
-- 🌱 &nbsp; I love learning. I'm currently into React and Flutter.
+- 🌱 &nbsp; I love learning.
 
 <br/>
 
